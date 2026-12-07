@@ -12,6 +12,9 @@ image: /assets/images/ROCKET.jpg
   View the YT video
 </a>
 
+Click hear to watch us taking apart a weedwacker!!
+ <a href="{{ 'https://youtu.be/Db6in03HM60?si=1A4SvxfkSEAEE5TP' | relative_url }}" target="_blank">
+  View the YT video
 
 More skeletoning
 <a href="{{ '/assets/202608MAE3230Hwk 9.pdf' | relative_url }}" target="_blank">
