@@ -6,7 +6,11 @@ technologies: [N/A]
 image: /assets/images/ROCKET.jpg
 ---
 
- Click here to watch uor explanation of a flywheel!! https://youtu.be/pCkaQMz4lB4?si=LR1TXPWCpAet2d1i
+ Click here to watch uor explanation of a flywheel!!
+
+ <a href="{{ 'https://youtu.be/pCkaQMz4lB4?si=LR1TXPWCpAet2d1i' | relative_url }}" target="_blank">
+  View the YT video
+</a>
 
 
 More skeletoning
