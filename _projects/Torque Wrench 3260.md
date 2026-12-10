@@ -97,25 +97,25 @@ These results are very similar to the ones calculated by hand. Unfortunately, th
 
 **2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.**
 
-<img src="/assets/images/BaselineBoundaryCond.png" alt="Baseline boundary condition" width="600">
+<img src="{{ '/assets/images/BaselineBoundaryCond.png' | relative_url }}" alt="Baseline boundary condition" width="600">
 
 *The upper 0.4 in of the drive is fixed in all directions.*
 
-<img src="/assets/images/BaselineForce.png" alt="Baseline force" width="600">
+<img src="{{ '/assets/images/BaselineForce.png' | relative_url }}" alt="Baseline force" width="600">
 
 *A force of 37.5 lbf is applied sideways at the end of the handle.*
 
-<img src="/assets/images/BaselineDeformation.png" alt="Baseline deformation" width="600">
+<img src="{{ '/assets/images/BaselineDeformation.png' | relative_url }}" alt="Baseline deformation" width="600">
 
 *The load point deflects 0.467 in.*
 <!-- NOTE: FEM load point deflection = 0.467 in (Total Deformation max). -->
 
-<img src="/assets/images/BaselineNormalStress.png" alt="Baseline normal stress" width="600">
+<img src="{{ '/assets/images/BaselineNormalStress.png' | relative_url }}" alt="Baseline normal stress" width="600">
 
 *The maximum normal stress is 96.2 ksi, at the corner where the drive meets the handle.*
 <!-- NOTE: Max normal stress (Z axis) = 96.2 ksi tension, -81.3 ksi compression, both at the corner where the drive meets the handle. -->
 
-<img src="/assets/images/BaselinevonMises.png" alt="Baseline von Mises stress" width="600">
+<img src="{{ '/assets/images/BaselinevonMises.png' | relative_url }}" alt="Baseline von Mises stress" width="600">
 
 *The maximum von Mises stress is 165.5 ksi, at the corner where the drive meets the handle.*
 <!-- NOTE: Max von Mises = 165.5 ksi at the drive/handle corner, below M42 yield (370 ksi). -->
@@ -139,15 +139,15 @@ The results are within 11% of each other, being .467 and .421 respectively. The 
 
 **1. Image(s) of CAD model. Must show all key dimensions.**
 
-<img src="/assets/images/CADTopDown.png" alt="Top-down view of the wrench" width="600">
+<img src="{{ '/assets/images/CADTopDown.png' | relative_url }}" alt="Top-down view of the wrench" width="600">
 
 *Top-down view. The handle is a solid round bar 18 in long and 0.50 in in diameter, with the 3/8 in square drive at one end.*
 
-<img src="/assets/images/CADface.png" alt="End view of the wrench" width="600">
+<img src="{{ '/assets/images/CADface.png' | relative_url }}" alt="End view of the wrench" width="600">
 
 *Drwaing of The Fusion Model.*
 
-<img src="/assets/images/CADDrawing.png" alt="End view of the wrench" width="600">
+<img src="{{ '/assets/images/CADDrawing.png' | relative_url }}" alt="End view of the wrench" width="600">
 
 *View from the handle end, showing the round 0.50 in cross-section and the drive.*
 
@@ -209,11 +209,11 @@ The design meets every requirement. The fatigue was the controlling restraint as
 
 **3. Diagram communicating how loads and boundary conditions were applied to your FEM model.**
 
-<img src="/assets/images/TWBoundaryCond.png" alt="Boundary condition" width="600">
+<img src="{{ '/assets/images/TWBoundaryCond.png' | relative_url }}" alt="Boundary condition" width="600">
 
 *The upper 0.4 in of the drive is fixed in all directions.*
 
-<img src="/assets/images/TWForce.png" alt="Applied force" width="600">
+<img src="{{ '/assets/images/TWForce.png' | relative_url }}" alt="Applied force" width="600">
 
 *A force of 33.3 lbf is applied to the end of the handle, perpendicular to it in the horizontal plane.*
 
@@ -224,19 +224,19 @@ Exact same setup as the baseline. Zero displacement in the head. Force an the di
 
 **4. Contour plot of maximum normal stress from FEM**
 
-<img src="/assets/images/TWNormalStress.png" alt="Normal stress" width="600">
+<img src="{{ '/assets/images/TWNormalStress.png' | relative_url }}" alt="Normal stress" width="600">
 
 *The maximum normal stress is 88.8 ksi in compression and 65.6 ksi in tension, at the corner where the drive meets the handle.*
 
 
 **5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection**
 
-<img src="/assets/images/TWDeformation.png" alt="Deformation" width="600">
+<img src="{{ '/assets/images/TWDeformation.png' | relative_url }}" alt="Deformation" width="600">
 
 *The load point deflects 1.27 in.*
 
 
-<img src="/assets/images/TWvonMises.png" alt="Von Mises stress" width="600">
+<img src="{{ '/assets/images/TWvonMises.png' | relative_url }}" alt="Von Mises stress" width="600">
 
 *The maximum von Mises stress is 111.1 ksi, at the corner where the drive meets the handle.*
 
