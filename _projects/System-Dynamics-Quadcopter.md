@@ -9,6 +9,6 @@ image: /assets/images/QUADCOPTER.jpg
 
 
 
-<a href="{{ '/assets/Exploring a System of Interest (2).pdf' | relative_url }}" target="_blank">
+<a href="{{ '/assets/Exploring a System of Interest (3).pdf' | relative_url }}" target="_blank">
   View the PDF which describes the Dynamics of a Quadcopter.
 </a>
